@@ -934,3 +934,11 @@ body.is-revealing .hero-arch { animation: arcoEntra 2.2s cubic-bezier(.2, .7, .2
 .hero-scroll { background: hsl(var(--accent) / 0.35); height: 2rem; bottom: calc(var(--layer-overlap) + 3rem); }
 .hero-scroll span { background: hsl(var(--accent-dark)); }
 body.is-revealing .hero-leaf, body.is-revealing .hero-phrase { animation: heroTextIn 1.6s cubic-bezier(.2, .7, .2, 1) 2.2s both; }
+
+/* Álbum compartido (botón y QR), dentro de Código de vestimenta */
+.album-block { max-width: 21rem; margin: 2.25rem auto 0; padding-top: 2rem; border-top: 1px solid hsl(var(--accent) / 0.45); }
+.album-title { margin-bottom: 0.5rem; }
+.album-text { color: hsl(var(--ink) / 0.75); }
+.album-qr { display: block; width: 11rem; margin: 1.25rem auto 0.75rem; padding: 0.35rem; background: #fff; border: 1px solid hsl(var(--accent) / 0.55); border-radius: 0.75rem; }
+.album-qr svg { display: block; width: 100%; height: auto; }
+.album-hint { font-size: 0.85rem; color: hsl(var(--ink) / 0.75); margin-bottom: 1rem; }
